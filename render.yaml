@@ -1,0 +1,26 @@
+# Render Blueprint —— 绑卡后在 Dashboard 用 "New > Blueprint" 导入本仓库即可一键创建
+# 也可继续用 API 创建（脚本已备好）。数据库密钥走 Dashboard 环境变量，不入库。
+services:
+  - type: web
+    name: vidbirch-api
+    runtime: docker
+    plan: free
+    region: singapore
+    branch: master
+    healthCheckPath: /app/vidbirch/config/boot
+    envVars:
+      - key: DB_HOST
+        value: gateway01.ap-northeast-1.prod.aws.tidbcloud.com
+      - key: DB_PORT
+        value: "4000"
+      - key: DB_USER
+        value: 464zRZZbQ2v416D.root
+      - key: DB_NAME
+        value: cool
+      # 以下两项为敏感值，请在 Dashboard 手动填写（sync: false 表示不同步到仓库）
+      - key: DB_PASSWORD
+        sync: false
+      - key: ADMIN_JWT_SECRET
+        sync: false
+      - key: APP_JWT_SECRET
+        sync: false
