@@ -1,0 +1,660 @@
+{
+  "vidbirch_ai_model": [
+    {
+      "name": "通义万相 文生视频",
+      "code": "video-t2v",
+      "type": 0,
+      "provider": "dashscope",
+      "description": "百炼 wan2.5-t2v-preview，文字转视频，5/10 秒，480P/720P/1080P",
+      "params": {
+        "durations": [
+          5,
+          10
+        ],
+        "ratios": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "resolutions": [
+          "480p",
+          "720p",
+          "1080p"
+        ]
+      },
+      "costCredit": 40,
+      "sort": 1,
+      "status": 1
+    },
+    {
+      "name": "通义万相 图生视频",
+      "code": "video-i2v",
+      "type": 0,
+      "provider": "dashscope",
+      "description": "百炼 wan2.5-i2v-preview，图片转视频，单张首帧图",
+      "params": {
+        "durations": [
+          5,
+          10
+        ],
+        "ratios": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "resolutions": [
+          "480p",
+          "720p",
+          "1080p"
+        ]
+      },
+      "costCredit": 40,
+      "sort": 2,
+      "status": 1
+    },
+    {
+      "name": "万相 视频参考 Lite",
+      "code": "video-vref",
+      "type": 0,
+      "provider": "dashscope",
+      "description": "百炼 wan2.6-r2v，视频参考，需公网视频链接，NEW",
+      "params": {
+        "durations": [
+          5
+        ],
+        "ratios": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "resolutions": [
+          "480p",
+          "720p"
+        ]
+      },
+      "costCredit": 30,
+      "sort": 3,
+      "status": 1
+    },
+    {
+      "name": "万相 首尾帧视频",
+      "code": "video-kf2v",
+      "type": 0,
+      "provider": "dashscope",
+      "description": "百炼 wanx2.1-kf2v-plus，首尾帧两张图生成过渡视频",
+      "params": {
+        "durations": [
+          5,
+          10
+        ],
+        "ratios": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "resolutions": [
+          "480p",
+          "720p",
+          "1080p"
+        ]
+      },
+      "costCredit": 40,
+      "sort": 4,
+      "status": 1
+    },
+    {
+      "name": "万相 多图参考 Lite",
+      "code": "video-mref",
+      "type": 0,
+      "provider": "dashscope",
+      "description": "百炼 wan2.6-r2v，多图参考，最多 3 张，NEW",
+      "params": {
+        "durations": [
+          5
+        ],
+        "ratios": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "resolutions": [
+          "480p",
+          "720p"
+        ]
+      },
+      "costCredit": 30,
+      "sort": 5,
+      "status": 1
+    },
+    {
+      "name": "Qwen Image 文生图",
+      "code": "image-t2i",
+      "type": 1,
+      "provider": "dashscope",
+      "description": "阿里云百炼 qwen-image-2.0 文生图，纯文字生成，无需上传图片",
+      "params": {
+        "ratios": [
+          "1:1",
+          "16:9",
+          "9:16"
+        ]
+      },
+      "costCredit": 30,
+      "sort": 1,
+      "status": 1
+    },
+    {
+      "name": "Qwen Image 图片编辑",
+      "code": "image-i2i",
+      "type": 1,
+      "provider": "dashscope",
+      "description": "阿里云百炼 qwen-image-2.0 图生图，1~3 张参考图 + 提示词编辑",
+      "params": {
+        "ratios": [
+          "1:1",
+          "16:9",
+          "9:16"
+        ]
+      },
+      "costCredit": 30,
+      "sort": 2,
+      "status": 1
+    }
+  ],
+  "vidbirch_template_category": [
+    {
+      "name": "百变造型",
+      "type": 0,
+      "icon": "icon-sparkles",
+      "sort": 1,
+      "status": 1
+    },
+    {
+      "name": "最新上线",
+      "type": 0,
+      "icon": "icon-new",
+      "sort": 2,
+      "status": 1
+    },
+    {
+      "name": "触碰心弦",
+      "type": 0,
+      "icon": "icon-heart",
+      "sort": 3,
+      "status": 1
+    },
+    {
+      "name": "随性舞动",
+      "type": 0,
+      "icon": "icon-music",
+      "sort": 4,
+      "status": 1
+    },
+    {
+      "name": "唯美人像",
+      "type": 0,
+      "icon": "icon-portrait",
+      "sort": 5,
+      "status": 1
+    },
+    {
+      "name": "文生图",
+      "type": 1,
+      "icon": "icon-picture",
+      "sort": 1,
+      "status": 1
+    },
+    {
+      "name": "图生图",
+      "type": 1,
+      "icon": "icon-picture",
+      "sort": 2,
+      "status": 1
+    }
+  ],
+  "vidbirch_template": [
+    {
+      "name": "华丽上线",
+      "categoryId": 1,
+      "type": 0,
+      "cover": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=700&q=80",
+      "prompt": "A stylish young woman walking confidently toward the camera, golden hour city street, cinematic slow motion, elegant outfit, soft wind blowing hair, high fashion film look",
+      "params": {
+        "section": "style",
+        "mode": "i2v",
+        "modelCode": "video-i2v",
+        "duration": 6,
+        "ratio": "9:16",
+        "resolution": "720p",
+        "costCredit": 90,
+        "notice": "请确保图片清晰完整，否则可能导致视频质量不佳。请选择 1 张照片，并确保上传的照片符合要求。",
+        "disclaimer": "请勿上传未经授权的图片",
+        "exampleTitle": "示例",
+        "slots": [
+          {
+            "kind": "image",
+            "label": "人物",
+            "desc": "请上传清晰的正面全身照。"
+          }
+        ],
+        "covers": [
+          "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700&q=80"
+        ]
+      },
+      "hot": 1,
+      "sort": 1,
+      "status": 1
+    },
+    {
+      "name": "闪耀登场",
+      "categoryId": 3,
+      "type": 0,
+      "cover": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700&q=80",
+      "prompt": "A young woman in a white dress turns gracefully by the seaside at sunset, hair flowing in the wind, warm backlight, cinematic camera push-in, dreamy and elegant, highly detailed",
+      "params": {
+        "section": "touch",
+        "mode": "i2v",
+        "modelCode": "video-i2v",
+        "duration": 6,
+        "ratio": "9:16",
+        "resolution": "720p",
+        "costCredit": 90,
+        "notice": "请确保图片清晰完整，否则可能导致视频质量不佳。请选择 1 张照片，并确保上传的照片符合要求。",
+        "disclaimer": "请勿上传未经授权的图片",
+        "exampleTitle": "示例",
+        "slots": [
+          {
+            "kind": "image",
+            "label": "人物",
+            "desc": "请上传清晰的正面全身照。"
+          }
+        ],
+        "covers": [
+          "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700&q=80"
+        ]
+      },
+      "hot": 1,
+      "sort": 2,
+      "status": 1
+    },
+    {
+      "name": "裙摆生花",
+      "categoryId": 1,
+      "type": 0,
+      "cover": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700&q=80",
+      "prompt": "Flowing floral dress spinning in a garden of red blossoms, petals floating in the air, soft sunlight, romantic cinematic slow motion",
+      "params": {
+        "section": "style",
+        "mode": "i2v",
+        "modelCode": "video-i2v",
+        "duration": 6,
+        "ratio": "9:16",
+        "resolution": "720p",
+        "costCredit": 90,
+        "notice": "请确保图片清晰完整，否则可能导致视频质量不佳。请选择 1 张照片，并确保上传的照片符合要求。",
+        "disclaimer": "请勿上传未经授权的图片",
+        "exampleTitle": "示例",
+        "slots": [
+          {
+            "kind": "image",
+            "label": "人物",
+            "desc": "请上传清晰的正面全身照。"
+          }
+        ],
+        "covers": [
+          "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=700&q=80"
+        ],
+        "videoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+      },
+      "hot": 1,
+      "sort": 3,
+      "status": 1
+    },
+    {
+      "name": "心动了",
+      "categoryId": 3,
+      "type": 0,
+      "cover": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=700&q=80",
+      "prompt": "A girl smiles shyly at the camera, warm indoor light, gentle head tilt, soft cinematic bokeh, tender mood, subtle motion",
+      "params": {
+        "section": "touch",
+        "mode": "i2v",
+        "modelCode": "video-i2v",
+        "duration": 6,
+        "ratio": "9:16",
+        "resolution": "720p",
+        "costCredit": 90,
+        "notice": "请确保图片清晰完整，否则可能导致视频质量不佳。请选择 1 张照片，并确保上传的照片符合要求。",
+        "disclaimer": "请勿上传未经授权的图片",
+        "exampleTitle": "示例",
+        "slots": [
+          {
+            "kind": "image",
+            "label": "人物",
+            "desc": "请上传清晰的正面半身照。"
+          }
+        ],
+        "covers": [
+          "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=700&q=80"
+        ]
+      },
+      "hot": 1,
+      "sort": 4,
+      "status": 1
+    },
+    {
+      "name": "甜心比心",
+      "categoryId": 3,
+      "type": 0,
+      "cover": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=700&q=80",
+      "prompt": "A girl making a finger heart gesture, sweet smile, pastel background, soft studio lighting, gentle cinematic motion",
+      "params": {
+        "section": "touch",
+        "mode": "i2v",
+        "modelCode": "video-i2v",
+        "duration": 6,
+        "ratio": "9:16",
+        "resolution": "720p",
+        "costCredit": 90,
+        "notice": "请确保图片清晰完整，否则可能导致视频质量不佳。请选择 1 张照片，并确保上传的照片符合要求。",
+        "disclaimer": "请勿上传未经授权的图片",
+        "exampleTitle": "示例",
+        "slots": [
+          {
+            "kind": "image",
+            "label": "人物",
+            "desc": "请上传清晰的正面半身照。"
+          }
+        ],
+        "covers": [
+          "https://images.unsplash.com/photo-1516726817505-f5ed825624d8?w=700&q=80"
+        ]
+      },
+      "hot": 1,
+      "sort": 5,
+      "status": 1
+    },
+    {
+      "name": "笑容化开妆",
+      "categoryId": 3,
+      "type": 0,
+      "cover": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=700&q=80",
+      "prompt": "A smiling woman on a sunny beach, palm trees, sea breeze moving her hair, bright natural light, cinematic slow motion",
+      "params": {
+        "section": "touch",
+        "mode": "i2v",
+        "modelCode": "video-i2v",
+        "duration": 6,
+        "ratio": "9:16",
+        "resolution": "720p",
+        "costCredit": 90,
+        "notice": "请确保图片清晰完整，否则可能导致视频质量不佳。请选择 1 张照片，并确保上传的照片符合要求。",
+        "disclaimer": "请勿上传未经授权的图片",
+        "exampleTitle": "示例",
+        "slots": [
+          {
+            "kind": "image",
+            "label": "人物",
+            "desc": "请上传清晰的正面半身照。"
+          }
+        ],
+        "covers": [
+          "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=700&q=80"
+        ]
+      },
+      "hot": 1,
+      "sort": 6,
+      "status": 1
+    },
+    {
+      "name": "复古名伶",
+      "categoryId": 1,
+      "type": 0,
+      "cover": "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=700&q=80",
+      "prompt": "Vintage 1950s film star portrait, warm tungsten light, graceful turn, 35mm grain, cinematic slow motion",
+      "params": {
+        "section": "style",
+        "mode": "i2v",
+        "modelCode": "video-i2v",
+        "duration": 6,
+        "ratio": "9:16",
+        "resolution": "720p",
+        "costCredit": 90,
+        "notice": "请确保图片清晰完整，否则可能导致视频质量不佳。请选择 1 张照片，并确保上传的照片符合要求。",
+        "disclaimer": "请勿上传未经授权的图片",
+        "exampleTitle": "示例",
+        "slots": [
+          {
+            "kind": "image",
+            "label": "人物",
+            "desc": "请上传清晰的正面半身照。"
+          }
+        ],
+        "covers": [
+          "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=700&q=80"
+        ]
+      },
+      "hot": 1,
+      "sort": 7,
+      "status": 1
+    },
+    {
+      "name": "随性摇摆",
+      "categoryId": 4,
+      "type": 0,
+      "cover": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=700&q=80",
+      "prompt": "A young woman dancing freely on the street, casual outfit, natural sunlight, handheld cinematic camera, joyful mood",
+      "params": {
+        "section": "dance",
+        "mode": "i2v",
+        "modelCode": "video-i2v",
+        "duration": 6,
+        "ratio": "9:16",
+        "resolution": "720p",
+        "costCredit": 90,
+        "notice": "请确保图片清晰完整，否则可能导致视频质量不佳。请选择 1 张照片，并确保上传的照片符合要求。",
+        "disclaimer": "请勿上传未经授权的图片",
+        "exampleTitle": "示例",
+        "slots": [
+          {
+            "kind": "image",
+            "label": "人物",
+            "desc": "请上传清晰的正面全身照。"
+          }
+        ],
+        "covers": [
+          "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700&q=80"
+        ]
+      },
+      "hot": 1,
+      "sort": 8,
+      "status": 1
+    },
+    {
+      "name": "舞步生风",
+      "categoryId": 4,
+      "type": 0,
+      "cover": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700&q=80",
+      "prompt": "Elegant dance movement, flowing skirt, soft stage light, cinematic slow motion, highly detailed",
+      "params": {
+        "section": "dance",
+        "mode": "i2v",
+        "modelCode": "video-i2v",
+        "duration": 6,
+        "ratio": "9:16",
+        "resolution": "720p",
+        "costCredit": 90,
+        "notice": "请确保图片清晰完整，否则可能导致视频质量不佳。请选择 1 张照片，并确保上传的照片符合要求。",
+        "disclaimer": "请勿上传未经授权的图片",
+        "exampleTitle": "示例",
+        "slots": [
+          {
+            "kind": "image",
+            "label": "人物",
+            "desc": "请上传清晰的正面全身照。"
+          }
+        ],
+        "covers": [
+          "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=700&q=80"
+        ]
+      },
+      "hot": 1,
+      "sort": 9,
+      "status": 1
+    },
+    {
+      "name": "自由节拍",
+      "categoryId": 4,
+      "type": 0,
+      "cover": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=700&q=80",
+      "prompt": "Carefree summer dance by the seaside, wind in hair, warm sunset, cinematic camera movement",
+      "params": {
+        "section": "dance",
+        "mode": "i2v",
+        "modelCode": "video-i2v",
+        "duration": 6,
+        "ratio": "9:16",
+        "resolution": "720p",
+        "costCredit": 90,
+        "notice": "请确保图片清晰完整，否则可能导致视频质量不佳。请选择 1 张照片，并确保上传的照片符合要求。",
+        "disclaimer": "请勿上传未经授权的图片",
+        "exampleTitle": "示例",
+        "slots": [
+          {
+            "kind": "image",
+            "label": "人物",
+            "desc": "请上传清晰的正面全身照。"
+          }
+        ],
+        "covers": [
+          "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=700&q=80"
+        ]
+      },
+      "hot": 1,
+      "sort": 10,
+      "status": 1
+    },
+    {
+      "name": "梦境插画",
+      "categoryId": 6,
+      "type": 1,
+      "cover": "https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=700&q=80",
+      "prompt": "A dreamy surreal illustration, floating islands above soft clouds, pastel gradient sky, delicate light particles, cinematic composition, highly detailed digital art",
+      "params": {
+        "section": "cat_6",
+        "mode": "t2i",
+        "modelCode": "image-t2i",
+        "ratio": "1:1",
+        "size": "1024x1024",
+        "costCredit": 30,
+        "notice": "这是「文生图」模板：无需上传素材，直接点击「立即创建」即可按预置提示词生成图片。",
+        "disclaimer": "生成内容仅供个人创作使用",
+        "exampleTitle": "示例",
+        "slots": []
+      },
+      "hot": 1,
+      "sort": 11,
+      "status": 1
+    },
+    {
+      "name": "风格重塑",
+      "categoryId": 7,
+      "type": 1,
+      "cover": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=700&q=80",
+      "prompt": "Reimagine the reference photo as a delicate watercolor illustration, soft brush strokes, warm pastel palette, dreamy lighting, keep the main subject and composition, highly detailed",
+      "params": {
+        "section": "cat_7",
+        "mode": "i2i",
+        "modelCode": "image-i2i",
+        "ratio": "1:1",
+        "size": "1024x1024",
+        "costCredit": 30,
+        "notice": "请上传 1 张清晰的参考图，AI 会保留主体并重新演绎画风。",
+        "disclaimer": "请勿上传未经授权的图片",
+        "exampleTitle": "示例",
+        "slots": [
+          {
+            "kind": "image",
+            "label": "参考图",
+            "desc": "请上传 1 张清晰的参考图片。"
+          }
+        ]
+      },
+      "hot": 1,
+      "sort": 12,
+      "status": 1
+    }
+  ],
+  "vidbirch_config": [
+    {
+      "cKey": "boot.showMemberGuide",
+      "cValue": "1",
+      "remark": "是否展示会员消费引导"
+    },
+    {
+      "cKey": "member.message",
+      "cValue": "开通会员，解锁更多 AI 创作能力",
+      "remark": "会员消息"
+    },
+    {
+      "cKey": "text.terms",
+      "cValue": "欢迎使用 VidBirch。使用本软件即表示您同意服务条款。",
+      "remark": "服务条款"
+    },
+    {
+      "cKey": "text.privacy",
+      "cValue": "我们尊重并保护您的隐私。除您明确同意外，我们不会收集与提供服务无关的个人信息。\n\n一、我们收集的信息\n1. 账号信息：手机号、用户 ID、积分与会员状态，用于登录、权益发放与客服支持。\n2. 创作内容：您上传的图片、视频、提示词与生成记录，用于完成 AI 创作并在「创作历史」中展示。\n3. 设备与使用信息（仅在您同意后）：经 AppsFlyer 采集设备标识、广告标识（如 IDFA / GAID）、应用内事件与渠道来源，用于归因统计与产品优化。\n\n二、数据使用与出境\nAppsFlyer 提供归因与统计分析服务，相关数据可能传输至中国境外服务器。我们将依据《个人信息保护法》《数据安全法》等法规，采取必要措施保护您的个人信息安全。\n\n三、您的选择\n您可以在「我的账户 → 广告与隐私」中随时关闭数据采集。关闭后我们不再通过 AppsFlyer 采集上述信息，但基础创作功能不受影响。\n\n四、其他\n如需查询、更正或删除您的个人信息，或对本政策有疑问，请通过「联系我们」提出。政策更新会在本页公示。",
+      "remark": "隐私政策（含 AppsFlyer 采集披露与同意开关说明）"
+    },
+    {
+      "cKey": "text.credit",
+      "cValue": "积分用于 AI 创作消耗，会员可享受更多积分权益。",
+      "remark": "积分说明"
+    },
+    {
+      "cKey": "text.about",
+      "cValue": "VidBirch - AI 视频与图片创作工具",
+      "remark": "关于我们"
+    },
+    {
+      "cKey": "text.contact",
+      "cValue": "请联系客服邮箱：support@vidbirch.com",
+      "remark": "联系我们"
+    },
+    {
+      "cKey": "text.faq",
+      "cValue": "常见问题：积分不足怎么办？可通过会员购买或积分包充值。",
+      "remark": "常见问题"
+    },
+    {
+      "cKey": "text.version",
+      "cValue": "1.0.0",
+      "remark": "版本号"
+    },
+    {
+      "cKey": "home.banners",
+      "cValue": "[{\"id\":1,\"tag\":\"本周热门\",\"title\":\"让照片动起来\",\"subtitle\":\"一张照片，生成电影感短片\",\"cover\":\"https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=900&q=85\",\"covers\":[\"https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=900&q=85\"],\"templateId\":1},{\"id\":2,\"tag\":\"新品上线\",\"title\":\"闪耀登场\",\"subtitle\":\"海边转身，光线替你说话\",\"cover\":\"https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=900&q=85\",\"covers\":[\"https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=900&q=85\"],\"templateId\":2},{\"id\":3,\"tag\":\"灵感推荐\",\"title\":\"随性舞动\",\"subtitle\":\"每一次转身，都自带节奏\",\"cover\":\"https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=900&q=85\",\"covers\":[\"https://images.unsplash.com/photo-1517841905240-472988babdf9?w=900&q=85\"],\"templateId\":8},{\"id\":4,\"tag\":\"限时精选\",\"title\":\"裙摆生花\",\"subtitle\":\"花瓣与慢镜头，浪漫刚好\",\"cover\":\"https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=900&q=85\",\"covers\":[\"https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=900&q=85\"],\"videoUrl\":\"https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4\",\"templateId\":3}]",
+      "remark": "首页轮播 Banner（JSON 数组，按数组顺序播放）"
+    },
+    {
+      "cKey": "home.capabilities",
+      "cValue": "[{\"key\":\"vref\",\"label\":\"视频参考\",\"route\":\"/create/video?mode=vref\",\"colors\":[\"#A66CFF\",\"#6A3BFF\"],\"icon\":\"videocam\",\"badge\":\"images\",\"badgeColor\":\"#FF6B9A\"},{\"key\":\"t2v\",\"label\":\"文字转视频\",\"route\":\"/create/video?mode=t2v\",\"colors\":[\"#FF9A5A\",\"#FF5B6E\"],\"icon\":\"document-text\",\"badge\":\"play\",\"badgeColor\":\"#8B5CF6\"},{\"key\":\"kf2v\",\"label\":\"首尾帧视频\",\"route\":\"/create/video?mode=kf2v\",\"colors\":[\"#4AA8FF\",\"#2E6BFF\"],\"icon\":\"play\",\"badge\":\"images\",\"badgeColor\":\"#7C5CFF\"},{\"key\":\"i2i\",\"label\":\"AI 图片编辑\",\"route\":\"/create/image?mode=i2i\",\"colors\":[\"#38CFA0\",\"#12A87B\"],\"icon\":\"sparkles\",\"badge\":\"color-wand\",\"badgeColor\":\"#2ED6A8\"},{\"key\":\"outfit\",\"label\":\"AI 换装\",\"route\":\"/(tabs)/templates?section=style\",\"colors\":[\"#FF6B9A\",\"#E63C7A\"],\"icon\":\"shirt\",\"badge\":\"sparkles\",\"badgeColor\":\"#A66CFF\"},{\"key\":\"t2i\",\"label\":\"文生图\",\"route\":\"/create/image?mode=t2i\",\"colors\":[\"#42C6FF\",\"#2E7CFF\"],\"icon\":\"text\",\"badge\":\"add\",\"badgeColor\":\"#5AC8FA\"}]",
+      "remark": "「AI 能力」面板入口（JSON 数组）"
+    },
+    {
+      "cKey": "pay.products",
+      "cValue": "[{\"code\":\"credit_100\",\"name\":\"100 积分\",\"amount\":990,\"credit\":100,\"vipDays\":0},{\"code\":\"credit_500\",\"name\":\"500 积分\",\"amount\":3990,\"credit\":500,\"vipDays\":0},{\"code\":\"vip_week\",\"name\":\"周会员\",\"amount\":1499,\"credit\":1500,\"vipDays\":7},{\"code\":\"vip_month\",\"name\":\"会员月卡\",\"amount\":1990,\"credit\":0,\"vipDays\":30},{\"code\":\"vip_year\",\"name\":\"年会员\",\"amount\":2999,\"credit\":1500,\"vipDays\":365}]",
+      "remark": "会员/积分套餐（JSON 数组，amount 单位分，服务端权威）"
+    },
+    {
+      "cKey": "template.showDemo",
+      "cValue": "0",
+      "remark": "演示模板混入开关（1 开启 / 0 关闭，默认关闭）"
+    },
+    {
+      "cKey": "pay.aggregate",
+      "cValue": "{\"enabled\":false,\"label\":\"聚合支付\",\"gateway\":\"\",\"mchId\":\"\",\"apiKey\":\"\",\"signType\":\"MD5\",\"payType\":\"\",\"createPath\":\"/submit.php\",\"createMethod\":\"POST\",\"queryPath\":\"/api.php?act=order\",\"notifyUrl\":\"\",\"returnUrl\":\"\"}",
+      "remark": "聚合支付配置（唯一支付通道，未配置完成时禁止下单；字段映射见后台高级配置）"
+    }
+  ]
+}

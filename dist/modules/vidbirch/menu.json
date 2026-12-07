@@ -1,0 +1,265 @@
+[
+  {
+    "name": "VidBirch 管理",
+    "router": "/vidbirch",
+    "perms": null,
+    "type": 0,
+    "icon": "icon-video",
+    "orderNum": 1,
+    "viewPath": null,
+    "keepAlive": true,
+    "isShow": true,
+    "childMenus": [
+      {
+        "name": "AI 模型",
+        "router": "/vidbirch/model",
+        "perms": null,
+        "type": 1,
+        "icon": "icon-goods",
+        "orderNum": 1,
+        "viewPath": "modules/vidbirch/views/model.vue",
+        "keepAlive": true,
+        "isShow": true,
+        "childMenus": [
+          {
+            "name": "操作权限",
+            "router": null,
+            "perms": "vidbirch:ai_model:add,vidbirch:ai_model:update,vidbirch:ai_model:delete,vidbirch:ai_model:info,vidbirch:ai_model:list,vidbirch:ai_model:page",
+            "type": 2,
+            "icon": null,
+            "orderNum": 0,
+            "viewPath": null,
+            "keepAlive": false,
+            "isShow": true,
+            "childMenus": []
+          }
+        ]
+      },
+      {
+        "name": "模板分类",
+        "router": "/vidbirch/category",
+        "perms": null,
+        "type": 1,
+        "icon": "icon-menu",
+        "orderNum": 2,
+        "viewPath": "modules/vidbirch/views/category.vue",
+        "keepAlive": true,
+        "isShow": true,
+        "childMenus": [
+          {
+            "name": "操作权限",
+            "router": null,
+            "perms": "vidbirch:template_category:add,vidbirch:template_category:update,vidbirch:template_category:delete,vidbirch:template_category:info,vidbirch:template_category:list,vidbirch:template_category:page",
+            "type": 2,
+            "icon": null,
+            "orderNum": 0,
+            "viewPath": null,
+            "keepAlive": false,
+            "isShow": true,
+            "childMenus": []
+          }
+        ]
+      },
+      {
+        "name": "模板管理",
+        "router": "/vidbirch/template",
+        "perms": null,
+        "type": 1,
+        "icon": "icon-doc",
+        "orderNum": 3,
+        "viewPath": "modules/vidbirch/views/template.vue",
+        "keepAlive": true,
+        "isShow": true,
+        "childMenus": [
+          {
+            "name": "操作权限",
+            "router": null,
+            "perms": "vidbirch:template:add,vidbirch:template:update,vidbirch:template:delete,vidbirch:template:info,vidbirch:template:list,vidbirch:template:page",
+            "type": 2,
+            "icon": null,
+            "orderNum": 0,
+            "viewPath": null,
+            "keepAlive": false,
+            "isShow": true,
+            "childMenus": []
+          }
+        ]
+      },
+      {
+        "name": "创作记录",
+        "router": "/vidbirch/creation",
+        "perms": null,
+        "type": 1,
+        "icon": "icon-video",
+        "orderNum": 4,
+        "viewPath": "modules/vidbirch/views/creation.vue",
+        "keepAlive": true,
+        "isShow": true,
+        "childMenus": [
+          {
+            "name": "操作权限",
+            "router": null,
+            "perms": "vidbirch:creation:add,vidbirch:creation:update,vidbirch:creation:delete,vidbirch:creation:info,vidbirch:creation:list,vidbirch:creation:page",
+            "type": 2,
+            "icon": null,
+            "orderNum": 0,
+            "viewPath": null,
+            "keepAlive": false,
+            "isShow": true,
+            "childMenus": []
+          }
+        ]
+      },
+      {
+        "name": "用户账户（已合并到 App 用户）",
+        "router": "/vidbirch/account",
+        "perms": null,
+        "type": 1,
+        "icon": "icon-user",
+        "orderNum": 5,
+        "viewPath": "modules/vidbirch/views/account.vue",
+        "keepAlive": true,
+        "isShow": false,
+        "childMenus": [
+          {
+            "name": "操作权限",
+            "router": null,
+            "perms": "vidbirch:user_account:add,vidbirch:user_account:update,vidbirch:user_account:delete,vidbirch:user_account:info,vidbirch:user_account:list,vidbirch:user_account:page",
+            "type": 2,
+            "icon": null,
+            "orderNum": 0,
+            "viewPath": null,
+            "keepAlive": false,
+            "isShow": true,
+            "childMenus": []
+          }
+        ]
+      },
+      {
+        "name": "积分流水",
+        "router": "/vidbirch/creditLog",
+        "perms": null,
+        "type": 1,
+        "icon": "icon-amount",
+        "orderNum": 6,
+        "viewPath": "modules/vidbirch/views/creditLog.vue",
+        "keepAlive": true,
+        "isShow": true,
+        "childMenus": [
+          {
+            "name": "操作权限",
+            "router": null,
+            "perms": "vidbirch:credit_log:add,vidbirch:credit_log:update,vidbirch:credit_log:delete,vidbirch:credit_log:info,vidbirch:credit_log:list,vidbirch:credit_log:page",
+            "type": 2,
+            "icon": null,
+            "orderNum": 0,
+            "viewPath": null,
+            "keepAlive": false,
+            "isShow": true,
+            "childMenus": []
+          }
+        ]
+      },
+      {
+        "name": "订单管理",
+        "router": "/vidbirch/order",
+        "perms": null,
+        "type": 1,
+        "icon": "icon-cart",
+        "orderNum": 7,
+        "viewPath": "modules/vidbirch/views/order.vue",
+        "keepAlive": true,
+        "isShow": true,
+        "childMenus": [
+          {
+            "name": "操作权限",
+            "router": null,
+            "perms": "payment:order:add,payment:order:update,payment:order:delete,payment:order:info,payment:order:list,payment:order:page",
+            "type": 2,
+            "icon": null,
+            "orderNum": 0,
+            "viewPath": null,
+            "keepAlive": false,
+            "isShow": true,
+            "childMenus": []
+          }
+        ]
+      },
+      {
+        "name": "业务配置",
+        "router": "/vidbirch/config",
+        "perms": null,
+        "type": 1,
+        "icon": "icon-set",
+        "orderNum": 8,
+        "viewPath": "modules/vidbirch/views/config.vue",
+        "keepAlive": true,
+        "isShow": true,
+        "childMenus": [
+          {
+            "name": "操作权限",
+            "router": null,
+            "perms": "vidbirch:config:add,vidbirch:config:update,vidbirch:config:delete,vidbirch:config:info,vidbirch:config:list,vidbirch:config:page",
+            "type": 2,
+            "icon": null,
+            "orderNum": 0,
+            "viewPath": null,
+            "keepAlive": false,
+            "isShow": true,
+            "childMenus": []
+          }
+        ]
+      },
+      {
+        "name": "内容与套餐",
+        "router": "/vidbirch/content",
+        "perms": null,
+        "type": 1,
+        "icon": "icon-set",
+        "orderNum": 9,
+        "viewPath": "modules/vidbirch/views/content.vue",
+        "keepAlive": true,
+        "isShow": true,
+        "childMenus": [
+          {
+            "name": "操作权限",
+            "router": null,
+            "perms": "vidbirch:config:add,vidbirch:config:update,vidbirch:config:delete,vidbirch:config:info,vidbirch:config:list,vidbirch:config:page",
+            "type": 2,
+            "icon": null,
+            "orderNum": 0,
+            "viewPath": null,
+            "keepAlive": false,
+            "isShow": true,
+            "childMenus": []
+          }
+        ]
+      },
+      {
+        "name": "App 用户",
+        "router": "/vidbirch/appUser",
+        "perms": null,
+        "type": 1,
+        "icon": "icon-user",
+        "orderNum": 10,
+        "viewPath": "modules/vidbirch/views/appUser.vue",
+        "keepAlive": true,
+        "isShow": true,
+        "childMenus": [
+          {
+            "name": "操作权限",
+            "router": null,
+            "perms": "user:info:add,user:info:update,user:info:delete,user:info:info,user:info:list,user:info:page",
+            "type": 2,
+            "icon": null,
+            "orderNum": 0,
+            "viewPath": null,
+            "keepAlive": false,
+            "isShow": true,
+            "childMenus": []
+          }
+        ]
+      }
+    ]
+  }
+]
